@@ -1,0 +1,24 @@
+# VCS compile output
+simv
+simv.daidir/
+csrc/
+ucli.key
+vc_hdrs.h
+AN.DB/
+
+# Logs and waveforms
+*.log
+*.vpd
+*.vcd
+*.fsdb
+DVEfiles/
+verdiLog/
+novas*
+
+# Coverage databases and reports (we'll keep the final report in docs/)
+*.vdb/
+urgReport/
+
+# Editor and Mac junk
+*.swp
+.DS_Store
