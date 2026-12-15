@@ -10,10 +10,10 @@ class hello_test extends uvm_test;
 	endfunction
 
 	virtual task run_phase(uvm_phase phase);
-	//	phase.raise_objection(this);
+		phase.raise_objection(this);
 		`uvm_info("HELLO", "Hello, uvm.", UVM_LOW)
 		#10ns;
 		`uvm_info("HELLO", "Done after 10ns", UVM_LOW)
-	//	phase.drop_objection(this);
+		phase.drop_objection(this);
 	endtask
 endclass
