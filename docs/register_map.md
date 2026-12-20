@@ -13,7 +13,7 @@
 | Bits | Name | Access | Reset | Behavior |
 |---|---|---|---|---|
 | 0 | enable | R/W | 0 | 0 = pushes into the FIFO are ignored. 1 = mailbox on. Starts off. |
-| 1 | clear | W, reads 0 | 0 | Write 1: empties the FIFO. Self-clears the next cycle. Always reads 0. |
+| 1 | clear | W, reads 0 | 0 | Write 1: empties the FIFO. Self-clears the next cycle. Always reads 0. a CTRL write only takes effect if sel_i[0] = 1 |
 | 2 | irq_en | R/W | 0 | 1 = `irq_o` can go high. Starts off. |
 | 3 | reserved | none | 0 | Reads 0. Writes ignored. |
 | 7:4 | thresh | R/W | 4'hF | `irq_o` goes high when the FIFO count reaches thresh (if irq_en = 1). Max is 15, so it can't mean "exactly full" (16). |
@@ -33,6 +33,8 @@
 | 8 | overflow | R/W1C | 0 | Set to 1 when a push arrives while full. Stays 1 until the CPU writes 1 to this bit. Writing 0 leaves it alone. |
 | 9 | underflow | R/W1C | 0 | Set to 1 when a pop arrives while empty. Stays 1 until the CPU writes 1 to this bit. Writing 0 leaves it alone. |
 | 31:10 | reserved | none | 0 | Reads 0. Writes ignored. |
+
+- W1C only takes effect if sel_i[1] = 1
 
 ## TXDATA (0x08)
 
