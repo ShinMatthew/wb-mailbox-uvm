@@ -1,4 +1,3 @@
-`timescale 1ns/1ps
 module tb_smoke;
   logic clk = 0, rst = 1;
   logic cyc = 0, stb = 0, we = 0;
