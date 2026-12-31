@@ -19,7 +19,7 @@ class wb_seq_item extends uvm_sequence_item;
   constraint c_adr  { adr dist { [0:4] :/ 8, [5:7] :/ 2 }; }
 
   // 80% 4'hF, 20% spread over everything else
-  constraint c_sel  { sel dist { 4'hF :/ 8, [4'h0:4'hE] :/ 2} }
+  constraint c_sel  { sel dist { 4'hF :/ 8, [4'h0:4'hE] :/ 2}; }
 
   // idle is between 0 and 3
   constraint c_idle { idle inside [0:3] }
