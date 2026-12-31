@@ -22,7 +22,7 @@ class wb_seq_item extends uvm_sequence_item;
   constraint c_sel  { sel dist { 4'hF :/ 8, [4'h0:4'hE] :/ 2}; }
 
   // idle is between 0 and 3
-  constraint c_idle { idle inside [0:3] }
+  constraint c_idle { idle inside { [0:3] }; }
 
   function new(string name = "wb_seq_item");
     super.new(name);
