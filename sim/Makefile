@@ -4,7 +4,9 @@
 TEST ?= hello_test
 SEED ?= 1
 
-SRCS = ../tb/agent/wb_seq_item.sv \
+SRCS = ../tb/if/wb_if.sv \
+       ../tb/agent/wb_seq_item.sv \
+       ../tb/agent/wb_driver.sv \
        ../tb/tests/hello_test.sv \
        ../tb/tb_top.sv
 
