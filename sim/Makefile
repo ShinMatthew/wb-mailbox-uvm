@@ -4,7 +4,9 @@
 TEST ?= hello_test
 SEED ?= 1
 
-SRCS = ../tb/if/wb_if.sv \
+SRCS = ../rtl/sync_fifo.sv \
+       ../rtl/wb_mailbox.sv \
+	   ../tb/if/wb_if.sv \
        ../tb/agent/wb_seq_item.sv \
        ../tb/agent/wb_driver.sv \
        ../tb/agent/wb_monitor.sv \
