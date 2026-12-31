@@ -7,6 +7,8 @@ SEED ?= 1
 SRCS = ../tb/if/wb_if.sv \
        ../tb/agent/wb_seq_item.sv \
        ../tb/agent/wb_driver.sv \
+       ../tb/agent/wb_monitor.sv \
+       ../tb/agent/wb_agent.sv \
        ../tb/tests/hello_test.sv \
        ../tb/tb_top.sv
 
