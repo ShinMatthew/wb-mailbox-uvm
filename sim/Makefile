@@ -4,7 +4,8 @@
 TEST ?= hello_test
 SEED ?= 1
 
-SRCS = ../tb/tests/hello_test.sv \
+SRCS = ../tb/agent/wb_seq_item.sv \
+       ../tb/tests/hello_test.sv \
        ../tb/tb_top.sv
 
 VCS_FLAGS = -full64 -sverilog -ntb_opts uvm-1.2 -timescale=1ns/1ps
